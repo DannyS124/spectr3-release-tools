@@ -65,12 +65,35 @@ this repository and are never committed — see [KEYS.md](KEYS.md) for storage,
 backup, and rotation. Only the **public** verification key
 (`spectr3-minisign.pub`) belongs in this repo.
 
-## Verifying a release
+## Verifying a download (for users)
+
+Every SPECTR3 release ships a `SHA256SUMS` manifest and a minisign signature of
+it (`SHA256SUMS.minisig` / `.minisig2`). Put those next to the files you
+downloaded, then run both checks:
 
 ```sh
+# 1. AUTHENTICITY — is this really from the author?
+#    Using the key string directly (no key file needed):
+minisign -Vm SHA256SUMS -P U0ws8qHKQLwcrQbzKSEXAHQw//SlDzetBOLpiPYfXA0UeX1mALW7tplJ
+
+#    …or using the key file shipped in this repo:
 minisign -Vm SHA256SUMS -p spectr3-minisign.pub
+
+# 2. INTEGRITY — do the files match their listed hashes?
 sha256sum --strict -c SHA256SUMS
 ```
+
+Both must succeed. If either fails, **do not trust the binary.**
+
+SPECTR3's public signing key (`spectr3-minisign.pub`, key ID `AD1CBC40CAA1F22C`):
+
+```
+untrusted comment: minisign2 public key AD1CBC40CAA1F22C
+U0ws8qHKQLwcrQbzKSEXAHQw//SlDzetBOLpiPYfXA0UeX1mALW7tplJ
+```
+
+> Requires minisign 0.13 or newer — minisign 0.12 and earlier cannot verify
+> signatures made with this key.
 
 ## Honest limitations
 
