@@ -1,21 +1,52 @@
-MIT License
+SPECTR3 — Proprietary Software License
+Copyright (c) 2026 D34DR007. All rights reserved.
 
-Copyright (c) 2026 D34DR007
+SPECTR3 ("the Software") is proprietary software distributed in compiled
+binary form only. The source code is not provided. By downloading, copying,
+installing, or using the Software you agree to the terms below. If you do not
+agree, do not download, install, or use the Software.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. LICENSE GRANT
+   You are granted a personal, non-exclusive, non-transferable, revocable
+   license to run the official, unmodified SPECTR3 binary for lawful,
+   authorized security testing of systems you own or that you are explicitly
+   authorized in writing to test.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. RESTRICTIONS
+   You may NOT, in whole or in part:
+   (a) copy, redistribute, resell, sublicense, publish, host, rent, lease,
+       lend, or otherwise make the Software available to any third party;
+   (b) modify, adapt, translate, or create derivative works of the Software;
+   (c) reverse engineer, decompile, disassemble, or otherwise attempt to
+       derive or reconstruct the source code, algorithms, or internal design
+       of the Software, except, and only to the extent, that this restriction
+       is expressly prohibited by applicable mandatory law;
+   (d) remove, obscure, or alter any copyright, trademark, attribution, or
+       license notice contained in or displayed by the Software.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+3. AUTHORIZED USE ONLY
+   The Software is intended solely for authorized security assessment. You are
+   solely responsible for obtaining permission to test any target. Unauthorized
+   scanning or access of systems you do not own or control may be unlawful and
+   is strictly your responsibility.
+
+4. OWNERSHIP
+   The Software is licensed, not sold. All title, ownership, and intellectual
+   property rights in and to the Software remain with D34DR007. All rights not
+   expressly granted herein are reserved.
+
+5. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+6. LIMITATION OF LIABILITY
+   IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR
+   OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE,
+   ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+   DEALINGS IN THE SOFTWARE.
+
+7. TERMINATION
+   This license terminates automatically and immediately if you breach any of
+   its terms. Upon termination you must cease all use of the Software and
+   destroy all copies in your possession or control.

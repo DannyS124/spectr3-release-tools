@@ -3,8 +3,12 @@
 A small, dependency-light release-protection pipeline for building, signing,
 verifying, and optionally encrypting a release of the SPECTR3 binary.
 
-This repository contains **only the release tooling** — no application source.
-Point it at your SPECTR3 project directory and it drives the release.
+SPECTR3 is **proprietary, closed-source software distributed as a signed binary
+only** (see [LICENSE](LICENSE)). This repository holds the release/verification
+tooling and the public signing key — **not** the application source. End users
+download the prebuilt, signed binary from the
+[Releases](../../releases) page and verify it with the key here. Building from
+source requires the private source tree, which is not published.
 
 ## What it does
 
@@ -65,6 +69,16 @@ this repository and are never committed — see [KEYS.md](KEYS.md) for storage,
 backup, and rotation. Only the **public** verification key
 (`spectr3-minisign.pub`) belongs in this repo.
 
+## Download & run (users)
+
+1. Go to the [Releases](../../releases) page and download, for the version you want:
+   the `spectr3` binary (or the `.tar.zst`), `SHA256SUMS`, and `SHA256SUMS.minisig2`.
+2. Verify them (next section). **Only run the binary if verification passes.**
+3. `chmod +x spectr3 && ./spectr3 --help`
+
+Use of the binary is governed by the proprietary [LICENSE](LICENSE):
+authorized testing only, no redistribution, no reverse engineering.
+
 ## Verifying a download (for users)
 
 Every SPECTR3 release ships a `SHA256SUMS` manifest and a minisign signature of
@@ -105,4 +119,8 @@ compiled logic.
 
 ## License
 
-[MIT](LICENSE).
+**Proprietary — all rights reserved.** See [LICENSE](LICENSE). SPECTR3 is
+closed-source; redistribution, modification, and reverse engineering are not
+permitted. The license files in this repo (scripts, docs) exist so you can
+*verify* an official release — they do not grant any rights to the SPECTR3
+application itself.
