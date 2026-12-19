@@ -1,3 +1,4 @@
+<img width="1280" height="854" alt="Screenshot_20261218_200909" src="https://github.com/user-attachments/assets/0911979b-0336-45a2-a929-0a552ffd7314" />
 # spectr3-release-tools
 
 A small, dependency-light release-protection pipeline for building, signing,
