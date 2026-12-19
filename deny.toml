@@ -1,0 +1,38 @@
+# cargo-deny policy for auditing the SPECTR3 project's dependencies.
+# Used by `release.sh audit` via `cargo deny --config .../deny.toml check`.
+# This lives with the tooling, not in the private application.
+
+[advisories]
+# Fail on security advisories and yanked crates. Uses the default RustSec DB.
+yanked = "deny"
+
+[licenses]
+# Permissive licenses we accept for dependencies. Currently only the first
+# three are present (md5 = Apache-2.0/MIT, sha1_smol = BSD-3-Clause); the rest
+# are common permissive licenses pre-approved for when dependencies change.
+allow = [
+    "MIT",
+    "Apache-2.0",
+    "BSD-3-Clause",
+    "Apache-2.0 WITH LLVM-exception",
+    "BSD-2-Clause",
+    "ISC",
+    "Unicode-3.0",
+    "Zlib",
+]
+# Don't fail on allow-list entries that no current crate uses.
+unused-allowed-license = "allow"
+confidence-threshold = 0.8
+# The SPECTR3 application itself is private and not published to a registry;
+# skip license evaluation of private/unpublished workspace crates. For this to
+# skip the app, its Cargo.toml should set `publish = false` (recommended for a
+# private binary); otherwise cargo-deny still reports the app as unlicensed.
+private = { ignore = true }
+
+[bans]
+multiple-versions = "warn"
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
+allow-registry = ["https://github.com/rust-lang/crates.io-index"]

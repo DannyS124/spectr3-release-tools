@@ -1,0 +1,15 @@
+# Generated release artifacts — never part of the tool's source history
+/dist/
+
+# Private key / secret / identity material — MUST never be committed
+*.key
+*.sec
+minisign.key
+*secret*
+*.age-identity
+age-identity.txt
+
+# OS / editor cruft
+*.swp
+*~
+.DS_Store
