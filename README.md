@@ -1,8 +1,9 @@
 <img width="1280" height="854" alt="Screenshot_20261218_200909" src="https://github.com/user-attachments/assets/0911979b-0336-45a2-a929-0a552ffd7314" />
 # spectr3-release-tools
 
-A small, dependency-light release-protection pipeline for building, signing,
-verifying, and optionally encrypting a release of the SPECTR3 binary.
+This repository provides the release, integrity, and verification tooling for
+**SPECTR3**, a command-line RTSP camera discovery and security-assessment tool.
+It is for authorized security testing only.
 
 SPECTR3 is **proprietary, closed-source software distributed as a signed binary
 only** (see [LICENSE](LICENSE)). This repository holds the release/verification
@@ -11,7 +12,27 @@ download the prebuilt, signed binary from the
 [Releases](../../releases) page and verify it with the key here. Building from
 source requires the private source tree, which is not published.
 
-## What it does
+## What SPECTR3 does
+
+SPECTR3 discovers and assesses RTSP-capable camera devices, using more than
+one discovery method so that it works across common networks and products:
+
+- **Network discovery** — can scan a single host or CIDR range, or
+  automatically detect reachable LAN targets with ONVIF WS-Discovery,
+  SSDP, and mDNS.
+- **RTSP stream probing** — checks common RTSP ports and URLs to identify
+  accessible cameras and usable stream paths.
+- **Credential testing** — supports custom username/password lists and
+  `user:password` matrices for checking default or known credentials.
+- **Evidence capture** — optionally grabs thumbnails, records short clips,
+  or previews exposed streams.
+- **Reporting** — produces Markdown and CSV reports and ranks hosts by a
+  risk score.
+
+Use SPECTR3 only on systems you own or for which you have explicit written
+authorization. It must not be used for unauthorized scanning or access.
+
+## What this repository does
 
 - **Hardened, reproducible-ish build** — builds `--release` with the project's
   hardening flags and sanitizes embedded source paths (no `$HOME` leaks).
@@ -79,6 +100,20 @@ backup, and rotation. Only the **public** verification key
 
 Use of the binary is governed by the proprietary [LICENSE](LICENSE):
 authorized testing only, no redistribution, no reverse engineering.
+
+Basic usage on an authorized network:
+
+```sh
+# Interactive menu
+./spectr3
+
+# Detect and probe LAN targets automatically
+./spectr3 auto
+
+# Assess one host or a CIDR range
+./spectr3 -t 192.168.1.42
+./spectr3 -t 192.168.1.0/24
+```
 
 ## Verifying a download (for users)
 
